@@ -1,0 +1,99 @@
+/* Custom Date/Time Picker */
+.datetime-picker {
+    margin: 20px 0;
+    text-align: left;
+}
+
+.picker-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: var(--primary-black);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Days Scroll */
+.days-container {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent-gold) #eee;
+}
+
+.day-card {
+    min-width: 80px;
+    background: #f5f5f5;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.day-card:hover {
+    background: #e0e0e0;
+}
+
+.day-card.selected {
+    background: var(--primary-black);
+    color: var(--accent-gold);
+    border-color: var(--accent-gold);
+}
+
+.day-name {
+    display: block;
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+}
+
+.day-number {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Time Grid */
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: 10px;
+}
+
+.time-slot {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.9rem;
+}
+
+.time-slot:hover:not(:disabled) {
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+}
+
+.time-slot.selected {
+    background: var(--accent-gold);
+    color: white;
+    border-color: var(--accent-gold);
+}
+
+.time-slot:disabled {
+    background: #eee;
+    color: #aaa;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+
+/* Hidden Input */
+input[type="datetime-local"].hidden-input {
+    display: none;
+}
